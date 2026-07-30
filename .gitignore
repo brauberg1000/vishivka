@@ -1,0 +1,6 @@
+.env
+*.log
+.DS_Store
+
+# WordPress data lives in Docker volumes, not in repo
+wp-content/
